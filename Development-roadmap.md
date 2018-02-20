@@ -1,0 +1,17 @@
+There are still a lot of features that need to be added to make Ferro fit for general and production use.
+Currently this is the list (and order) of features. Note that some features may be extracted into
+a separate gem.
+
+## 0.10 branch
+
+- Documentation
+- Better testset
+- Object Relational Manager
+- I18n (needs ORM)
+- Markdown parser
+
+## 0.11 branch
+
+- Service Worker
+- ActionCable client
+- Capture mouse/touch events
