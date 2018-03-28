@@ -4,8 +4,8 @@ a separate gem.
 
 ## 0.10 branch
 
-- Documentation
-- Better testset
+- Documentation (0.10.1)
+- Better testset (Help appreciated)
 - Object Relational Manager
 - I18n (needs ORM)
 - Markdown parser
