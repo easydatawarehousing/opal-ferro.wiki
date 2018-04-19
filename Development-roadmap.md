@@ -5,8 +5,8 @@ a separate gem.
 ## 0.10 branch
 
 - Documentation (0.10.1)
-- Better testset (Help appreciated)
-- Object Relational Manager
+- Better testset (In progress)
+- Object Relational Manager (In progress)
 - I18n (needs ORM)
 - Markdown parser
 
