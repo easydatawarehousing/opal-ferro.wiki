@@ -3,9 +3,8 @@ Currently this is the list (and order) of features. Note that some features may 
 a separate gem.
 
 - Rewrite AJAX client
-- Object Relational Manager
-- I18n
+- Websockets client
+- Object Relational Manager (maybe)
 - Markdown parser
 - Service Worker
-- ActionCable client
 - Capture mouse/touch events
